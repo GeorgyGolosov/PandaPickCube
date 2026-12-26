@@ -1,0 +1,10 @@
+*.sh text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.pt binary
+*.mp4 binary
+events.out.tfevents.* binary
+results/*/*.log -text -diff
+results/*/config.json -text
+hypothesis.md -text

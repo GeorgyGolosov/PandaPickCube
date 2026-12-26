@@ -210,3 +210,9 @@ __marimo__/
 logs/
 *.mp4
 *.pt
+
+# Сохранённые результаты Практики 2. Новые запуски пишутся в logs/.
+!/results/*/train.log
+!/results/*/inference.log
+!/results/*/inference.mp4
+!/results/*/model_*.pt

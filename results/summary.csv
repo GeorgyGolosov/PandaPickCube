@@ -1,0 +1,6 @@
+experiment,iteration,mean_reward,delta_reward,successes,delta_successes,episodes,grasps,eval_reward,mean_distance_m
+baseline,1000,1393.46,0.00,10,0,10,10,1522.26,0.0102
+max_iters_500,499,1190.41,-203.05,8,-2,10,10,1358.75,0.0328
+box_target_strong,1000,4554.86,3161.40,10,0,10,10,1496.31,0.0139
+qpos_strong,1000,4536.30,3142.84,0,-10,10,0,106.63,0.3680
+no_floor_collision_x10,1000,1742.39,348.93,10,0,10,10,1508.47,0.0102

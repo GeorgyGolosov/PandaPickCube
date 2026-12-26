@@ -1,0 +1,6 @@
+playground[learning]==0.1.0
+jax[cuda12]==0.6.2
+mujoco==3.5.0
+mujoco-mjx==3.5.0
+rsl-rl-lib==6.1.0
+tensorboard
